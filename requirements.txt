@@ -1,0 +1,5 @@
+python-dotenv
+pyaudio
+boto3
+aws-sdk-bedrock-runtime
+smithy-aws-core
